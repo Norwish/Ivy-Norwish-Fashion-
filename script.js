@@ -1,1 +1,1 @@
-document.querySelectorAll('nav a').forEach(a=>a.onclick=e=>{e.preventDefault();document.querySelector(a.getAttribute('href')).scrollIntoView({behavior:'smooth'});});
+const b=document.querySelector(".button");b.onmouseover=()=>b.style.transform="scale(1.08)";b.onmouseout=()=>b.style.transform="scale(1)";
